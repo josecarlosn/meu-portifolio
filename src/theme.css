@@ -1,0 +1,92 @@
+/* src/theme.css
+   ============================================================
+   🎨 PAINEL DE PERSONALIZAÇÃO DO TEMA
+   ============================================================
+   Este é o ÚNICO arquivo que você precisa editar para mudar a
+   identidade visual inteira do site: cores, fontes, espaçamento
+   de cards, intensidade do glassmorphism, etc.
+
+   Depois de editar aqui, NENHUM componente precisa ser tocado —
+   todo o resto do código lê essas variáveis automaticamente.
+   ============================================================ */
+
+:root {
+  /* ---------- 1. CORES DE FUNDO (dark mode) ---------- */
+  --color-bg-950: #1a4266;   /* fundo principal (mais escuro) */
+  --color-bg-900: #0f0f13;   /* fundo de cards/seções alternadas */
+  --color-bg-800: #13131a;   /* fundo de modais */
+  --color-bg-700: #1c1c25;   /* bordas sutis, divisores */
+  --color-bg-600: #2a2a36;   /* hover de elementos escuros */
+
+  /* ---------- 2. COR DE DESTAQUE (accent) ---------- */
+  /* Troque estas duas cores para mudar o gradiente principal
+     usado em botões, links, ícones e títulos em destaque. */
+  --color-accent-1: #eeff00;   /* ciano — início do gradiente */
+  --color-accent-1-soft: #eeff00;
+  --color-accent-2: #ffb300;   /* violeta — fim do gradiente */
+  --color-accent-2-soft: #eaff00;
+
+  /* Cor de destaque usada nos cards de categoria "Automações" */
+  --color-accent-3: #d33434;   /* verde esmeralda */
+
+  /* ---------- 3. TEXTO ---------- */
+  --color-text-primary: #f4f4f5;   /* títulos, texto principal */
+  --color-text-secondary: #a1a1aa; /* parágrafos, descrições */
+  --color-text-muted: #71717a;     /* legendas, labels pequenos */
+
+  /* ---------- 4. TIPOGRAFIA ---------- */
+  /* Troque os nomes das fontes aqui. Lembre-se de atualizar também
+     o @import no topo do index.css se usar fontes do Google Fonts. */
+  --font-display: "Space Grotesk", sans-serif;  /* títulos */
+  --font-body: "Inter", sans-serif;              /* texto corrido */
+  --font-mono: "JetBrains Mono", monospace;      /* tags, código, labels */
+
+  /* ---------- 5. FORMAS & ESPAÇAMENTO ---------- */
+  --radius-card: 1rem;       /* 16px — arredondamento dos cards */
+  --radius-pill: 9999px;     /* botões em formato de pílula */
+  --border-width: 1px;
+
+  /* ---------- 6. GLASSMORPHISM ---------- */
+  --glass-bg: rgba(255, 255, 255, 0.02);   /* fundo translúcido do card */
+  --glass-bg-hover: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-blur: 8px;                        /* intensidade do blur */
+
+  /* ---------- 7. ANIMAÇÃO DE REDE DE NÓS (Hero) ---------- */
+  --node-color-1: var(--color-accent-1);
+  --node-color-2: var(--color-accent-2);
+  --node-color-3: var(--color-text-primary);
+  --node-line-opacity: 0.12;
+  --node-count-max: 60;       /* quantidade máxima de pontos */
+  --node-connect-distance: 130; /* distância (px) para conectar nós */
+
+  /* ---------- 8. GRID DE FUNDO ---------- */
+  --grid-line-color: rgba(255, 255, 255, 0.04);
+  --grid-size: 48px;
+}
+
+/* ============================================================
+   PRESETS DE TEMA (opcional)
+   ============================================================
+   Quer trocar a paleta inteira rapidamente? Comente o bloco
+   :root de cores acima e descomente um dos presets abaixo,
+   ou crie o seu seguindo o mesmo padrão.
+   ============================================================ */
+
+/*
+:root[data-theme="emerald"] {
+  --color-accent-1: #34d399;
+  --color-accent-1-soft: #10b981;
+  --color-accent-2: #fbbf24;
+  --color-accent-2-soft: #f59e0b;
+}
+*/
+
+/*
+:root[data-theme="rose"] {
+  --color-accent-1: #fb7185;
+  --color-accent-1-soft: #f43f5e;
+  --color-accent-2: #818cf8;
+  --color-accent-2-soft: #6366f1;
+}
+*/
